@@ -8,7 +8,7 @@
 		<version>4.2.0</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.mentor</groupId>
+	<groupId>com.bharath</groupId>
 	<artifactId>wallet-ledger-api</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>wallet-ledger-api</name>

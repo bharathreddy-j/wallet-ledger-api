@@ -1,4 +1,4 @@
-package com.mentor.wallet;
+package com.bharath.wallet;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
